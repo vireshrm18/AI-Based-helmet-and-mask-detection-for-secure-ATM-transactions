@@ -1,4 +1,4 @@
-# ATM Security System
+# AI Based Mask and Helmet Detection for Secure ATM Transactions:
 
 A real-time facial recognition and security monitoring system designed to prevent fraudulent ATM transactions by detecting and blocking users wearing masks, helmets, or other facial coverings.
 
